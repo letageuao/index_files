@@ -1,0 +1,26 @@
+@media print {
+  header, footer, nav, aside {
+  display: none;
+  }
+    
+body {
+  background-image: none;
+}
+    
+    a:after {
+	content:" <" attr(href) ">";
+}
+    a[href^=http]:after {
+	content:" <" attr(href) ">";
+}
+    h3 {
+	page-break-before: always;
+}
+    h3 + h3 {
+	page-break-before: always;
+}
+    ul, img, table {
+	page-break-inside: avoid;
+}
+
+}
